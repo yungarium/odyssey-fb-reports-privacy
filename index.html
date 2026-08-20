@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Политика конфиденциальности — Odyssey FB Reports</title>
+    <style>
+      body {
+        margin: 0 auto;
+        max-width: 720px;
+        padding: 32px 20px 64px;
+        font: 16px/1.55 system-ui, -apple-system, sans-serif;
+        color: #111;
+        background: #fff;
+      }
+      h1 {
+        font-size: 28px;
+        line-height: 1.25;
+        margin: 0 0 8px;
+      }
+      h2 {
+        font-size: 18px;
+        margin: 28px 0 8px;
+      }
+      p,
+      li {
+        color: #222;
+      }
+      .meta {
+        color: #555;
+        font-size: 14px;
+        margin: 0 0 24px;
+      }
+      .box {
+        border: 1px solid #ddd;
+        background: #f7f7f7;
+        padding: 12px 14px;
+        border-radius: 8px;
+      }
+      a {
+        color: #0b57d0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Политика конфиденциальности</h1>
+    <p class="meta">
+      Odyssey FB Reports<br />
+      Дата вступления в силу: 20 августа 2026
+    </p>
+
+    <p>
+      Это политика конфиденциальности расширения Chrome
+      <strong>Odyssey FB Reports</strong>. Расширение работает только в браузере
+      пользователя. Собственные серверы разработчика не используются.
+    </p>
+
+    <div class="box">
+      <strong>Limited Use.</strong> Данные пользователя используются только для
+      заявленной функции расширения: выгрузка отчетов Facebook Ads Manager в
+      указанный пользователем чат Telegram. Данные не продаются и не
+      используются для рекламы, кредитного скоринга или других целей, не
+      связанных с этой функцией.
+    </div>
+
+    <h2>Какие данные обрабатываются</h2>
+    <ul>
+      <li>
+        <strong>Токен Facebook Ads Manager (EAAB)</strong> снимается с уже
+        открытой вкладки Ads Manager (сеть и содержимое страницы), чтобы вызвать
+        Graph API от имени пользователя. Хранится локально в
+        <code>chrome.storage</code> этого профиля браузера.
+      </li>
+      <li>
+        <strong>Cookie <code>c_user</code></strong> на доменах Facebook —
+        чтобы сопоставить сессию Facebook с сохраненным токеном. Другие cookie
+        не читаются.
+      </li>
+      <li>
+        <strong>Имя и id пользователя Facebook</strong> — из Graph
+        <code>/me</code>, чтобы подписать отчет.
+      </li>
+      <li>
+        <strong>Метрики рекламы</strong> — spend, показы, клики, лиды, названия
+        объявлений, кампаний и Business portfolio за выбранный период.
+      </li>
+      <li>
+        <strong>Настройки Telegram</strong> — username и chat_id (для топика:
+        <code>chat_id:номер</code>). Их задает пользователь; хранятся локально.
+        Токен бота зашит в расширении и используется только для отправки отчета.
+      </li>
+    </ul>
+
+    <h2>Как данные используются</h2>
+    <p>
+      Только по действию пользователя «Выгрузить отчет»: расширение запрашивает
+      Insights у Facebook Graph, собирает Excel (один файл на каждый Business
+      portfolio) и отправляет файлы в указанный чат Telegram.
+    </p>
+
+    <h2>Куда передаются данные</h2>
+    <ul>
+      <li>
+        <strong>graph.facebook.com</strong> (Meta) — список Business portfolio,
+        рекламные кабинеты и Insights.
+      </li>
+      <li>
+        <strong>api.telegram.org</strong> (Telegram) — готовые XLSX и текстовая
+        подпись. Токен Facebook в Telegram не отправляется.
+      </li>
+    </ul>
+    <p>
+      Разработчик не получает эти данные на свои серверы. Третьим лицам, кроме
+      Facebook Graph и Telegram Bot API, данные не передаются. Данные не
+      продаются.
+    </p>
+
+    <h2>Хранение</h2>
+    <p>
+      Настройки, токен Ads Manager и служебный статус отчета хранятся локально в
+      хранилище расширения Chrome. Срок хранения — пока пользователь не удалит
+      расширение или не очистит данные сайта/расширения в браузере.
+    </p>
+
+    <h2>Удаление</h2>
+    <p>
+      Удалите расширение в <code>chrome://extensions</code> или очистите данные
+      расширения в настройках Chrome. Локальное хранилище будет стерто.
+    </p>
+
+    <h2>Чего нет</h2>
+    <ul>
+      <li>Своей аналитики, рекламы и аккаунтов разработчика.</li>
+      <li>Удаленного кода и загрузки чужого JavaScript.</li>
+      <li>Логина в Facebook от имени пользователя.</li>
+    </ul>
+
+    <h2>Дети</h2>
+    <p>
+      Расширение не предназначено для детей младше 13 лет и сознательно не
+      собирает данные детей.
+    </p>
+
+    <h2>Изменения</h2>
+    <p>
+      Если политика изменится, новая версия будет опубликована на этой странице
+      с обновленной датой.
+    </p>
+
+    <h2>Контакты</h2>
+    <p>
+      Вопросы по данным:
+      <a href="https://github.com/yungarium"
+        >github.com/yungarium</a
+      >
+    </p>
+  </body>
+</html>
