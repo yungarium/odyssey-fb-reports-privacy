@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Политика конфиденциальности — Odyssey FB Reports</title>
+    <title>Политика конфиденциальности - Odyssey FB Reports</title>
     <style>
       body {
         margin: 0 auto;
@@ -46,21 +46,20 @@
     <h1>Политика конфиденциальности</h1>
     <p class="meta">
       Odyssey FB Reports<br />
-      Дата вступления в силу: 20 августа 2026
+      Дата вступления в силу: 2 сентября 2026
     </p>
 
     <p>
       Это политика конфиденциальности расширения Chrome
-      <strong>Odyssey FB Reports</strong>. Расширение работает только в браузере
-      пользователя. Собственные серверы разработчика не используются.
+      <strong>Odyssey FB Reports</strong>. Расширение работает в браузере
+      пользователя и отправляет готовые отчеты в Odyssey Analytics.
     </p>
 
     <div class="box">
       <strong>Limited Use.</strong> Данные пользователя используются только для
       заявленной функции расширения: выгрузка отчетов Facebook Ads Manager в
-      указанный пользователем чат Telegram. Данные не продаются и не
-      используются для рекламы, кредитного скоринга или других целей, не
-      связанных с этой функцией.
+      Odyssey Analytics. Данные не продаются и не используются для рекламы,
+      кредитного скоринга или других целей, не связанных с этой функцией.
     </div>
 
     <h2>Какие данные обрабатываются</h2>
@@ -72,22 +71,23 @@
         <code>chrome.storage</code> этого профиля браузера.
       </li>
       <li>
-        <strong>Cookie <code>c_user</code></strong> на доменах Facebook —
+        <strong>Cookie <code>c_user</code></strong> на доменах Facebook -
         чтобы сопоставить сессию Facebook с сохраненным токеном. Другие cookie
         не читаются.
       </li>
       <li>
-        <strong>Имя и id пользователя Facebook</strong> — из Graph
-        <code>/me</code>, чтобы подписать отчет.
+        <strong>Имя и id пользователя Facebook</strong> - из Graph
+        <code>/me</code>.
       </li>
       <li>
-        <strong>Метрики рекламы</strong> — spend, показы, клики, лиды, названия
-        объявлений, кампаний и Business portfolio за выбранный период.
+        <strong>Метрики рекламы</strong> - spend, показы, охват, клики, лиды,
+        регистрации, покупки, названия объявлений, кампаний и Business
+        portfolio за выбранный период.
       </li>
       <li>
-        <strong>Настройки Telegram</strong> — username и chat_id (для топика:
-        <code>chat_id:номер</code>). Их задает пользователь; хранятся локально.
-        Токен бота зашит в расширении и используется только для отправки отчета.
+        <strong>Ключ аналитики</strong> - <code>ody_...</code>. Его задает
+        пользователь; хранится локально. Им расширение подписывает выгрузку в
+        Odyssey Analytics.
       </li>
     </ul>
 
@@ -95,30 +95,30 @@
     <p>
       Только по действию пользователя «Выгрузить отчет»: расширение запрашивает
       Insights у Facebook Graph, собирает Excel (один файл на каждый Business
-      portfolio) и отправляет файлы в указанный чат Telegram.
+      portfolio) и отправляет файлы в Odyssey Analytics.
     </p>
 
     <h2>Куда передаются данные</h2>
     <ul>
       <li>
-        <strong>graph.facebook.com</strong> (Meta) — список Business portfolio,
+        <strong>graph.facebook.com</strong> (Meta) - список Business portfolio,
         рекламные кабинеты и Insights.
       </li>
       <li>
-        <strong>api.telegram.org</strong> (Telegram) — готовые XLSX и текстовая
-        подпись. Токен Facebook в Telegram не отправляется.
+        <strong>odyssey-analytics-gules.vercel.app</strong> (Odyssey Analytics)
+        - готовые XLSX и дата отчета. Токен Facebook на этот сервер не
+        отправляется.
       </li>
     </ul>
     <p>
-      Разработчик не получает эти данные на свои серверы. Третьим лицам, кроме
-      Facebook Graph и Telegram Bot API, данные не передаются. Данные не
-      продаются.
+      Третьим лицам, кроме Facebook Graph и Odyssey Analytics, данные не
+      передаются. Данные не продаются.
     </p>
 
     <h2>Хранение</h2>
     <p>
       Настройки, токен Ads Manager и служебный статус отчета хранятся локально в
-      хранилище расширения Chrome. Срок хранения — пока пользователь не удалит
+      хранилище расширения Chrome. Срок хранения - пока пользователь не удалит
       расширение или не очистит данные сайта/расширения в браузере.
     </p>
 
@@ -130,7 +130,7 @@
 
     <h2>Чего нет</h2>
     <ul>
-      <li>Своей аналитики, рекламы и аккаунтов разработчика.</li>
+      <li>Рекламы и аккаунтов разработчика внутри расширения.</li>
       <li>Удаленного кода и загрузки чужого JavaScript.</li>
       <li>Логина в Facebook от имени пользователя.</li>
     </ul>
@@ -150,8 +150,8 @@
     <h2>Контакты</h2>
     <p>
       Вопросы по данным:
-      <a href="https://github.com/yungarium"
-        >github.com/yungarium</a
+      <a href="https://github.com/yungarium/odyssey-fb-reports/issues"
+        >github.com/yungarium/odyssey-fb-reports/issues</a
       >
     </p>
   </body>

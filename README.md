@@ -1,1 +1,5 @@
-Public privacy policy for the Odyssey FB Reports Chrome extension.
+# Odyssey FB Reports - privacy policy
+
+Public page for Chrome Web Store:
+
+https://yungarium.github.io/odyssey-fb-reports-privacy/
